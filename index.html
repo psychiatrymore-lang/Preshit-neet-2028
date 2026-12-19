@@ -1,1 +1,36 @@
-
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Preshit NEET 2028</title>
+<style>
+body{font-family:Arial;background:#eef3f8;margin:0;color:#17334c}
+header{background:#102b46;color:white;padding:22px}
+main{padding:20px;max-width:600px;margin:auto}
+.card{background:white;padding:20px;border-radius:14px;margin-top:20px}
+button{background:#1769aa;color:white;padding:14px;border:0;border-radius:8px}
+</style>
+</head>
+<body>
+<header>
+<h2>Preshit NEET 2028</h2>
+NEET Practice Platform
+</header>
+<main>
+<div class="card">
+<h2>Welcome, Preshit!</h2>
+<p>Your personal NEET question bank.</p>
+<input type="file" id="file" accept=".json">
+<p id="status">No question bank loaded.</p>
+<button onclick="start()">Start Practice</button>
+</div>
+</main>
+<script>
+function start(){
+document.getElementById('status').innerText=
+'Your practice platform is ready for questions.';
+}
+</script>
+</body>
+</html>
